@@ -1,0 +1,9 @@
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid #grid1 [data]="data()" primaryKey="ProductID" [autoGenerate]="false" height="600px" width="100%" [rowEditable]="true">
+    <igx-column field="ProductID" header="Product ID" [hidden]="true"></igx-column>
+    <igx-column field="ProductName" header="Product Name"></igx-column>
+    <igx-column field="UnitPrice" header="Price" dataType="number"></igx-column>
+    <igx-column field="OrderDate" header="OrderDate" dataType="date"></igx-column>
+  </igx-grid>
+  <div><button (click)="doBeginAddRow()">新規追加用の行を表示</button></div>
+</div>

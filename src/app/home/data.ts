@@ -1,4 +1,4 @@
-export const DATA: any[] = [{
+export const DATA = [{
     ProductID: 1,
     ProductName: "Chai",
     SupplierID: 1,
